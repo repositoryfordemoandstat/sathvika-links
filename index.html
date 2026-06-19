@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sathvikaa Diaries — Links</title>
+<meta name="description" content="Connect with Sathvikaa Diaries — content creator and video editor. Instagram, YouTube, WhatsApp and website all in one place." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+
+<style>
+  :root{
+    --blush:#f8e9e4; --blush-2:#f3ddd6; --card:#fdf6f3; --card-soft:#f7e4df;
+    --rose:#c56e89; --rose-deep:#ad5575; --rose-soft:#e8a9bc;
+    --maroon:#3a2026; --ink:#6a4a52; --ink-soft:#8a6a72; --script:#cd7f99;
+    --line:#ecccc4;
+    --shadow:0 18px 50px -22px rgba(120,55,75,.4);
+    --shadow-sm:0 12px 30px -18px rgba(120,55,75,.4);
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  body{
+    font-family:'Poppins', system-ui, sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 600px at 50% -10%, var(--blush-2), transparent 60%),
+      linear-gradient(180deg, var(--blush), #f4e0da);
+    min-height:100vh;
+    display:flex; align-items:center; justify-content:center;
+    padding:40px 20px;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{ color:inherit; text-decoration:none; }
+
+  .card{
+    width:100%; max-width:440px;
+    text-align:center;
+    animation:rise .7s cubic-bezier(.16,1,.3,1) both;
+  }
+  @keyframes rise{ from{ opacity:0; transform:translateY(22px); } to{ opacity:1; transform:none; } }
+
+  /* avatar */
+  .avatar{
+    width:118px; height:118px; margin:0 auto 18px;
+    border-radius:50%; overflow:hidden;
+    border:5px solid #fff; box-shadow:var(--shadow);
+    background:var(--card-soft);
+  }
+  .avatar img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+  .name{ font-family:'Dancing Script', cursive; color:var(--script); font-size:2.4rem; font-weight:700; line-height:1; }
+  .diaries{
+    font-family:'Playfair Display', serif; font-weight:800; color:var(--maroon);
+    letter-spacing:.22em; text-transform:uppercase; font-size:.82rem; margin-top:2px;
+  }
+  .role{
+    display:inline-flex; align-items:center; gap:7px;
+    margin-top:14px; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--rose); font-weight:600;
+  }
+  .tagline{ margin:14px auto 0; max-width:34ch; font-size:.95rem; color:var(--ink); }
+
+  /* links */
+  .links{ display:flex; flex-direction:column; gap:14px; margin-top:30px; }
+  .link{
+    display:flex; align-items:center; gap:16px;
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:16px 20px; box-shadow:var(--shadow-sm);
+    font-weight:600; color:var(--maroon);
+    transition:transform .28s cubic-bezier(.16,1,.3,1), box-shadow .28s, border-color .28s;
+    position:relative;
+  }
+  .link:hover{ transform:translateY(-3px); box-shadow:var(--shadow); border-color:var(--rose-soft); }
+  .link:active{ transform:translateY(-1px) scale(.99); }
+  .link .ic{
+    width:46px; height:46px; flex:none; border-radius:13px;
+    display:grid; place-content:center; font-size:1.5rem; color:#fff;
+  }
+  .link .txt{ display:flex; flex-direction:column; align-items:flex-start; line-height:1.2; }
+  .link .txt b{ font-size:1rem; }
+  .link .txt span{ font-size:.78rem; color:var(--ink-soft); font-weight:400; }
+  .link .arrow{ margin-left:auto; color:var(--rose-soft); font-size:1.2rem; transition:transform .28s, color .28s; }
+  .link:hover .arrow{ transform:translateX(4px); color:var(--rose); }
+
+  .ic-insta{ background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af); }
+  .ic-yt{ background:linear-gradient(135deg,#ff5b5b,#e62117); }
+  .ic-wa{ background:linear-gradient(135deg,#3ddc84,#1faa53); }
+  .ic-web{ background:linear-gradient(135deg,var(--rose),var(--rose-deep)); }
+
+  .footer{ margin-top:28px; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); }
+  .footer .heart{ color:var(--rose); }
+
+  @media (max-width:380px){
+    .avatar{ width:104px; height:104px; }
+    .name{ font-size:2.1rem; }
+    .link{ padding:14px 16px; gap:13px; }
+    .link .ic{ width:42px; height:42px; font-size:1.35rem; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .card{ animation:none; }
+    .link{ transition:none; }
+  }
+</style>
+</head>
+<body>
+
+  <main class="card">
+    <div class="avatar">
+      <img src="avatar.jpg" alt="Sathvikaa Diaries"
+           onerror="this.onerror=null;this.parentElement.style.display='grid';this.parentElement.style.placeContent='center';this.replaceWith(Object.assign(document.createElement('i'),{className:'ph-fill ph-camera',style:'font-size:2.6rem;color:#c56e89'}));" />
+    </div>
+
+    <div class="name">Sathvikaa</div>
+    <div class="diaries">Diaries</div>
+    <div class="role"><i class="ph-fill ph-sparkle"></i> Content Creator &amp; Video Editor</div>
+    <p class="tagline">Turning everyday ideas into content that gets seen, shared and saved.</p>
+
+    <nav class="links">
+      <a class="link" href="https://www.instagram.com/sathvikaa_diaries?igsh=Y211MXd1amtpYXV6&utm_source=qr" target="_blank" rel="noopener">
+        <span class="ic ic-insta"><i class="ph-fill ph-instagram-logo"></i></span>
+        <span class="txt"><b>Instagram</b><span>@sathvikaa_diaries</span></span>
+        <i class="ph ph-arrow-up-right arrow"></i>
+      </a>
+
+      <a class="link" href="https://youtube.com/@sathvikaaparvathaneni?si=lHgm3U_XEoCfnO9G" target="_blank" rel="noopener">
+        <span class="ic ic-yt"><i class="ph-fill ph-youtube-logo"></i></span>
+        <span class="txt"><b>YouTube</b><span>Sathvikaa Parvathaneni</span></span>
+        <i class="ph ph-arrow-up-right arrow"></i>
+      </a>
+
+      <a class="link" href="https://wa.me/919492031888?text=Hi%20Sathvikaa%2C%20I'd%20love%20to%20work%20with%20you!" target="_blank" rel="noopener">
+        <span class="ic ic-wa"><i class="ph-fill ph-whatsapp-logo"></i></span>
+        <span class="txt"><b>WhatsApp</b><span>+91 94920 31888</span></span>
+        <i class="ph ph-arrow-up-right arrow"></i>
+      </a>
+
+      <a class="link" href="https://sathvikadiaries.in" target="_blank" rel="noopener">
+        <span class="ic ic-web"><i class="ph-fill ph-globe-hemisphere-east"></i></span>
+        <span class="txt"><b>Website</b><span>sathvikadiaries.in — Services &amp; Pricing</span></span>
+        <i class="ph ph-arrow-up-right arrow"></i>
+      </a>
+    </nav>
+
+    <p class="footer">Made with <span class="heart">&hearts;</span> · Sathvikaa Diaries</p>
+  </main>
+
+</body>
+</html>
